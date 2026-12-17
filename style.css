@@ -1,0 +1,553 @@
+/* =========================================
+   NOVA FITNESS STUDIO - style.css
+   ========================================= */
+
+/* ---------- Colours and settings ---------- */
+:root {
+  --bg: #0b0d10;
+  --bg-alt: #111419;
+  --card: #171b22;
+  --border: #272d37;
+  --text: #f5f7fa;
+  --muted: #a5adba;
+  --accent: #c6ff3d;
+  --accent-2: #3de8ff;
+  --radius: 18px;
+  --transition: 0.3s ease;
+  --heading-font: "Bebas Neue", Impact, sans-serif;
+  --body-font: "Poppins", Arial, sans-serif;
+}
+
+/* ---------- Reset and basics ---------- */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--body-font);
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+p {
+  color: var(--muted);
+}
+
+h1,
+h2 {
+  font-family: var(--heading-font);
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 1.05;
+}
+
+h2 {
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  margin-bottom: 1.5rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.container {
+  width: min(1150px, 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+/* ---------- Navigation bar ---------- */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(11, 13, 16, 0.88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-family: var(--heading-font);
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  color: var(--text);
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.nav-menu {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  position: relative;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--muted);
+  transition: color var(--transition);
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--text);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  font-size: 1.4rem;
+  padding: 0.25rem 0.75rem;
+  cursor: pointer;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.85rem 2rem;
+  border: 2px solid var(--accent);
+  border-radius: 50px;
+  font-family: var(--body-font);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition),
+              background var(--transition), color var(--transition);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(198, 255, 61, 0.25);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--accent);
+}
+
+.btn-outline:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+/* ---------- Hero section ---------- */
+.hero {
+  min-height: calc(100vh - 76px);
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding: 5rem 0;
+  background:
+    radial-gradient(circle at 15% 25%, rgba(198, 255, 61, 0.18), transparent 40%),
+    radial-gradient(circle at 85% 75%, rgba(61, 232, 255, 0.15), transparent 40%),
+    var(--bg);
+}
+
+.tagline,
+.section-label {
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  font-size: clamp(3.5rem, 11vw, 8rem);
+  margin-bottom: 1.25rem;
+}
+
+.hero h1 span {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-text {
+  max-width: 560px;
+  margin: 0 auto 2.25rem;
+  font-size: 1.1rem;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* ---------- Common section style ---------- */
+.section {
+  padding: 6rem 0;
+}
+
+.about,
+.plans {
+  background: var(--bg-alt);
+}
+
+.services,
+.plans {
+  text-align: center;
+}
+
+/* ---------- About ---------- */
+.about-grid,
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.about-text p:not(.section-label) {
+  margin-bottom: 1rem;
+}
+
+.about-features {
+  display: grid;
+  gap: 1rem;
+}
+
+.about-features li {
+  background: var(--card);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform var(--transition);
+}
+
+.about-features li:hover {
+  transform: translateX(8px);
+}
+
+/* ---------- Cards ---------- */
+.card-grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2.25rem 1.75rem;
+  transition: transform var(--transition), border-color var(--transition),
+              box-shadow var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: var(--accent);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* Service cards */
+.services .card-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.card-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  margin-bottom: 1.25rem;
+  font-size: 2rem;
+  background: rgba(198, 255, 61, 0.1);
+  border-radius: 50%;
+}
+
+/* ---------- Membership pricing cards ---------- */
+.plans .card-grid {
+  grid-template-columns: repeat(3, 1fr);
+  align-items: stretch;
+  padding-top: 1rem;
+}
+
+.plan-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.plan-card.featured {
+  border: 2px solid var(--accent);
+  background: linear-gradient(160deg, rgba(198, 255, 61, 0.12), var(--card) 55%);
+  transform: translateY(-12px);
+}
+
+.plan-card.featured:hover {
+  transform: translateY(-20px);
+}
+
+.badge {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 0.25rem 1rem;
+  border-radius: 50px;
+}
+
+.price {
+  font-family: var(--heading-font);
+  font-size: 3.5rem;
+  color: var(--text);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.price span {
+  font-family: var(--body-font);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.plan-card ul {
+  margin-bottom: 2rem;
+}
+
+.plan-card li {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.plan-card li::before {
+  content: "✓ ";
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.plan-btn {
+  margin-top: auto;
+}
+
+/* ---------- Contact ---------- */
+.contact-grid {
+  align-items: start;
+}
+
+address {
+  font-style: normal;
+  margin-top: 2rem;
+}
+
+address p {
+  margin-bottom: 0.75rem;
+}
+
+address strong {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+}
+
+.contact-form label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 0.35rem;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  font-family: var(--body-font);
+  font-size: 1rem;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1.25rem;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(198, 255, 61, 0.2);
+}
+
+.form-status {
+  color: var(--accent);
+  text-align: center;
+  margin-top: 0.75rem;
+}
+
+/* Visible outline for keyboard users */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 3px;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  text-align: center;
+  padding: 3rem 0;
+  border-top: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+
+/* ---------- Tablets and small laptops ---------- */
+@media (max-width: 1024px) {
+  .services .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .plans .card-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin-inline: auto;
+    gap: 2rem;
+  }
+
+  .plan-card.featured {
+    transform: none;
+  }
+}
+
+/* ---------- Mobiles ---------- */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    padding-bottom: 1rem;
+  }
+
+  /* script.js will add the "open" class */
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 0.75rem 0;
+  }
+
+  .section {
+    padding: 4rem 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .services .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .contact-form {
+    padding: 1.5rem;
+  }
+}
+
+/* Turn off movement for users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}

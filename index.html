@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nova Fitness Studio: strength, cardio, yoga and personal training.">
+  <title>Nova Fitness Studio | Train Strong, Live Better</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Your CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="header" id="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">NOVA <span>FITNESS</span></a>
+
+      <!-- Menu button (shown only on mobile) -->
+      <button class="menu-toggle" id="menu-toggle" type="button"
+              aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        &#9776;
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#plans" class="nav-link">Membership</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HOME ========== -->
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="tagline">Welcome to Nova Fitness Studio</p>
+        <h1>Build Your <span>Strongest</span> Self</h1>
+        <p class="hero-text">
+          Expert coaching, modern equipment and a friendly community
+          to help you reach your fitness goals.
+        </p>
+        <div class="hero-buttons">
+          <a href="#plans" class="btn btn-primary">Join Now</a>
+          <a href="#services" class="btn btn-outline">Explore Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-text">
+          <p class="section-label">About Us</p>
+          <h2>More Than Just a Gym</h2>
+          <p>
+            At Nova Fitness Studio, we believe fitness is for everyone.
+            Whether you are lifting your first weight or training for a
+            competition, our coaches guide you at every step.
+          </p>
+          <p>
+            We focus on safe technique, steady progress and a space
+            where you feel motivated to come back.
+          </p>
+        </div>
+
+        <ul class="about-features">
+          <li>
+            <h3>Expert Trainers</h3>
+            <p>Guidance that matches your level and goals.</p>
+          </li>
+          <li>
+            <h3>Modern Equipment</h3>
+            <p>Everything you need for strength and cardio.</p>
+          </li>
+          <li>
+            <h3>Flexible Timings</h3>
+            <p>Morning and evening batches for busy people.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <p class="section-label">Our Services</p>
+        <h2>Train Your Way</h2>
+
+        <div class="card-grid">
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🏋️</span>
+            <h3>Strength Training</h3>
+            <p>Build muscle and power with structured weight programmes.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🏃</span>
+            <h3>Cardio Fitness</h3>
+            <p>Improve stamina and heart health with guided sessions.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🧘</span>
+            <h3>Yoga &amp; Mobility</h3>
+            <p>Increase flexibility, balance and focus.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🤝</span>
+            <h3>Personal Training</h3>
+            <p>One-to-one coaching with a plan made for you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MEMBERSHIP PLANS ========== -->
+    <section class="section plans" id="plans">
+      <div class="container">
+        <p class="section-label">Membership Plans</p>
+        <h2>Choose Your Plan</h2>
+
+        <div class="card-grid">
+          <article class="card plan-card">
+            <h3>Basic</h3>
+            <p class="price">₹999<span>/month</span></p>
+            <ul>
+              <li>Gym floor access</li>
+              <li>Cardio equipment</li>
+              <li>Locker facility</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline plan-btn" data-plan="Basic">Choose Basic</a>
+          </article>
+
+          <article class="card plan-card featured">
+            <p class="badge">Most Popular</p>
+            <h3>Pro</h3>
+            <p class="price">₹1,799<span>/month</span></p>
+            <ul>
+              <li>Everything in Basic</li>
+              <li>Group classes</li>
+              <li>Yoga sessions</li>
+              <li>Monthly fitness check</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary plan-btn" data-plan="Pro">Choose Pro</a>
+          </article>
+
+          <article class="card plan-card">
+            <h3>Elite</h3>
+            <p class="price">₹2,999<span>/month</span></p>
+            <ul>
+              <li>Everything in Pro</li>
+              <li>Personal trainer</li>
+              <li>Custom workout plan</li>
+              <li>Nutrition guidance</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline plan-btn" data-plan="Elite">Choose Elite</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="section-label">Contact Us</p>
+          <h2>Start Your Journey</h2>
+          <p>Have a question? Send us a message.</p>
+
+          <!-- Replace these with your real details -->
+          <address>
+            <p><strong>Address:</strong> Your street, your city</p>
+            <p><strong>Phone:</strong> Your phone number</p>
+            <p><strong>Email:</strong> Your email address</p>
+            <p><strong>Hours:</strong> Mon to Sat, 6 AM to 10 PM</p>
+          </address>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+
+          <label for="phone">Phone (optional)</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel">
+
+          <label for="plan">Interested Plan</label>
+          <select id="plan" name="plan">
+            <option value="">Not sure yet</option>
+            <option value="Basic">Basic</option>
+            <option value="Pro">Pro</option>
+            <option value="Elite">Elite</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="logo">NOVA <span>FITNESS</span></p>
+      <p>&copy; <span id="year">2026</span> Nova Fitness Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Your JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
